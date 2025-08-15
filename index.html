@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kevin — Recetas, Desarrollo Personal y Hábitos</title>
+  <meta name="description" content="Kevin: recetas fáciles, desarrollo personal y rutinas para crear hábitos. Ebook 'Recetas Fáciles desde Casa' y recursos para emprender." />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ---------- Reset minimal ---------- */
+    :root{
+      --bg:#0f1724; /* dark navy */
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent:#FF7A59; /* warm orange */
+      --accent-2:#2DD4BF; /* teal */
+      --glass: rgba(255,255,255,0.04);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg,#071428 0%, #071827 40%, #061423 100%);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    /* ---------- Layout ---------- */
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:800;color:#081022;font-family:'Playfair Display',serif}
+    .brand h1{margin:0;font-size:18px;letter-spacing:0.2px}
+    .brand p{margin:0;font-size:12px;color:var(--muted)}
+
+    nav a{color:rgba(230,238,246,0.85);text-decoration:none;margin-left:18px;font-weight:600}
+    nav a.cta{background:var(--accent);color:#081022;padding:10px 14px;border-radius:10px;margin-left:22px}
+
+    /* ---------- Hero ---------- */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;padding:28px 0}
+    .hero .eyebrow{color:var(--accent-2);font-weight:700;margin-bottom:10px}
+    .hero h2{font-family:'Playfair Display', serif;font-size:44px;margin:0 0 12px}
+    .hero p.lead{color:var(--muted);margin:0 0 20px}
+    .hero .actions{display:flex;gap:12px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:700}
+    .btn.primary{background:linear-gradient(90deg,var(--accent),#FF5A3A);color:#081022}
+    .btn.ghost{border:1px solid rgba(255,255,255,0.06);color:inherit}
+
+    .card-visual{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 6px 30px rgba(3,7,18,0.6)}
+    .cover{width:100%;height:360px;border-radius:10px;background-image:url('portada.png');background-size:cover;background-position:center;}
+    .meta{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+    .meta small{color:var(--muted)}
+
+    /* ---------- Features ---------- */
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+    .feature{background:var(--glass);padding:18px;border-radius:12px}
+    .feature h4{margin:6px 0 8px}
+    .feature p{margin:0;color:var(--muted);font-size:14px}
+
+    /* ---------- Sections ---------- */
+    section{padding:36px 0;border-top:1px solid rgba(255,255,255,0.02)}
+    .section-head{display:flex;align-items:center;justify-content:space-between}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+
+    .recipe{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px}
+    .recipe h5{margin:0 0 8px}
+    .recipe p{color:var(--muted);margin:0 0 12px}
+    .tag{display:inline-block;background:rgba(255,255,255,0.04);padding:6px 10px;border-radius:999px;font-size:12px;color:var(--muted)}
+
+    /* ---------- Footer ---------- */
+    footer{padding:28px 0;color:var(--muted);font-size:14px;border-top:1px solid rgba(255,255,255,0.02)}
+
+    /* ---------- Responsive ---------- */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .features{grid-template-columns:1fr 1fr}
+      .grid-2{grid-template-columns:1fr}
+      .cover{height:260px}
+    }
+    @media (max-width:520px){
+      .features{grid-template-columns:1fr}
+      nav a{display:none}
+      nav a.cta{display:inline-block}
+      .brand h1{font-size:16px}
+      .hero h2{font-size:30px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <div class="logo">K</div>
+        <div>
+          <h1>Kevin</h1>
+          <p>Recetas • Desarrollo personal • Hábitos</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#recetas">Recetas</a>
+        <a href="#desarrollo">Desarrollo</a>
+        <a href="#habitos">Hábitos</a>
+        <a href="#" class="cta">Comprar ebook</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Cocina fácil · Rápido · Rentable</div>
+        <h2>Recetas que puedes preparar hoy mismo <br/>sin complicaciones</h2>
+        <p class="lead">7 recetas pensadas para principiantes, con una opción fit. Aprende, cocina y vende desde casa. Incluye plantilla de costos y consejos para emprender.</p>
+        <div class="actions">
+          <a href="#recetas" class="btn primary">Ver recetas</a>
+          <a href="#" class="btn ghost">Descargar muestra gratis</a>
+        </div>
+
+        <div class="features">
+          <div class="feature">
+            <strong>Fácil de seguir</strong>
+            <p>Pasos claros para que cualquiera pueda preparar los platos.</p>
+          </div>
+          <div class="feature">
+            <strong>Listo para vender</strong>
+            <p>Consejos de empaque, precios y venta para transformar tu cocina en negocio.</p>
+          </div>
+          <div class="feature">
+            <strong>Incluye opción FIT</strong>
+            <p>Una receta saludable para quienes cuidan su alimentación.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card-visual">
+        <div class="cover" role="img" aria-label="Portada del ebook"></div>
+        <div class="meta">
+          <small>Autor: Kevin</small>
+          <small>7 recetas • PDF</small>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Recetas preview -->
+    <section id="recetas">
+      <div class="section-head">
+        <h3>Recetas destacadas</h3>
+        <a href="#" class="tag">Ver todas</a>
+      </div>
+      <div class="grid-2">
+        <div class="recipe">
+          <h5>Deditos Crujientes</h5>
+          <p>Deliciosos bastones de papa y queso, crujientes por fuera y suaves por dentro. Rinden 10 bandejas.</p>
+          <div style="display:flex;gap:8px;margin-top:12px"><span class="tag">60 min</span><span class="tag">Venta</span></div>
+        </div>
+        <div class="recipe">
+          <h5>Cheesecake en Vasito</h5>
+          <p>Postre práctico y rentable, perfecto para entregar en packs. Ideal para eventos.</p>
+          <div style="display:flex;gap:8px;margin-top:12px"><span class="tag">90 min</span><span class="tag">Postre</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desarrollo personal -->
+    <section id="desarrollo">
+      <div class="section-head">
+        <h3>Desarrollo personal</h3>
+        <a href="#" class="tag">Artículos</a>
+      </div>
+      <p style="color:var(--muted);margin-top:12px">Consejos prácticos para mejorar tu productividad y mentalidad emprendedora: desde rutinas matutinas hasta cómo superar el miedo a vender tu producto.</p>
+    </section>
+
+    <!-- Hábitos -->
+    <section id="habitos">
+      <div class="section-head">
+        <h3>Hábitos y ejercicio</h3>
+        <a href="#" class="tag">Rutinas</a>
+      </div>
+      <p style="color:var(--muted);margin-top:12px">Rutinas sencillas de 10–20 minutos para hacer desde casa y complementar una vida más activa. Ideal para quienes empiezan.</p>
+    </section>
+
+    <!-- Call to action -->
+    <section style="display:flex;align-items:center;justify-content:space-between;gap:20px;padding:28px 0">
+      <div>
+        <h3>¿Listo para empezar?</h3>
+        <p style="color:var(--muted)">Compra el ebook y recibe recetas y guías prácticas para emprender desde casa.</p>
+      </div>
+      <div>
+        <a href="#" class="btn primary">Comprar ebook</a>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+        <div>
+          <strong>Kevin</strong>
+          <div style="color:var(--muted)">Recetas • Desarrollo • Hábitos</div>
+        </div>
+        <div style="color:var(--muted)">© Kevin — 2025</div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Pequeña mejora: si la imagen no carga, usamos un fallback de color
+    document.addEventListener('DOMContentLoaded', ()=>{
+      const cover = document.querySelector('.cover');
+      const img = new Image(); img.src = 'portada.png';
+      img.onload = ()=>{ cover.style.backgroundImage = `url('${img.src}')`; };
+      img.onerror = ()=>{ cover.style.backgroundImage = `linear-gradient(135deg, #FF7A59 0%, #2DD4BF 100%)`; }
+    });
+  </script>
+</body>
+</html>
